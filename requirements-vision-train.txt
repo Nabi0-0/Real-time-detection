@@ -1,0 +1,3 @@
+﻿# Vision Intelligence Lab - training dependencies
+-r requirements-vision.txt
+rfdetr[train]==1.12.1

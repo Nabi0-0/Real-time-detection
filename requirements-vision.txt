@@ -1,0 +1,8 @@
+﻿# Vision Intelligence Lab - core dependencies
+# Python 3.12.x
+# Install CPU PyTorch separately using the command in the project setup guide.
+
+torch==2.14.1
+torchvision==0.29.1
+ultralytics==8.4.217
+rfdetr==1.12.1

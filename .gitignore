@@ -4,7 +4,7 @@ __pycache__/
 *.pyo
 
 # Virtual environments
-.venv/
+.venv*/
 venv/
 env/
 
@@ -33,3 +33,13 @@ snapshots/
 
 # YOLO model weights
 *.weights
+
+# Generated experiment outputs
+runs/
+
+# Raw datasets and generated data
+/archive.zip
+/data/raw/
+/data/prepared/
+/data/processed/
+/data/outputs/
